@@ -1,18 +1,41 @@
-# Hey, I'm Anthony!
 
-I'm a 17 year old student currently studying in UAE exploring Computer Science, data analytics, and AI Architecture. 
+# Hi, I'm Anthony!
 
-### Current Interests:
-- Learning Python and GitHub
-- Exploring how to link coding with football data handling
-- Working on beginner-level CS projects
-- Developing and training AI models to perform at a high level and with great human likenesses
+I'm an A-Level student based in Dubai, UAE, with a strong interest in artificial intelligence, machine learning, and both hardware and software engineering.
 
-### 🛠️Skills in Progress:
-- 🐍Python
-- 📂GitHub
-- 📊Data Handling and Analytics
-- 🔧Problem Solving and Debugging
-- ✨Course in DeepLearning.AI with Andrew Ng regarding AI Prompting and the Ethical use of AI tools
+With approximately three years of Python programming experience, I enjoy applying computational thinking and mathematical principles to real-world problems.
 
-> Follow along as I learn and build more projects!
+## Technical Skills
+
+- Python programming
+- Object-oriented programming
+- Algorithms and data structures
+- SQL and relational databases
+- Problem-solving and debugging
+- Mathematical modelling
+
+## Featured Projects
+
+- **Gradebook System** — Student performance analysis and rule-based mathematics practice.
+- **Football League Simulator** — Randomized season simulation and automated league standings.
+- **Hospital Booking Prototype** — Interactive patient appointment and checkup simulation.
+
+## Currently Learning
+
+- Artificial intelligence and machine learning
+- AI-assisted software development
+- Data analysis and computational modelling
+
+## Professional Development
+
+- **AI Python for Beginners — DeepLearning.AI** (In progress)
+
+## Academic Background
+
+Currently studying A-Level Mathematics, Physics, Chemistry, and Computer Science.
+
+## Current Goals
+
+- Gain practical experience in AI, software engineering, and hardware engineering.
+- Develop more advanced Python applications incorporating AI technologies.
+- Explore the practical implementation of machine learning in real-world applications.
